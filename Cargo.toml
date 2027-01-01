@@ -1,0 +1,21 @@
+[package]
+name = "heading-kind"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Keep true heading and magnetic heading as separate kinds and refuse a mix."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/heading-kind"
+homepage = "https://github.com/SuperInstance/heading-kind"
+keywords = ["heading", "nmea", "kind"]
+categories = ["science"]
+
+[lib]
+name = "heading_kind"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
